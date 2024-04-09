@@ -14,9 +14,9 @@ To add a new feature, `a`:
    - `aReport.cpp` - The report file to show the results.
    - `aReport.hpp` - A header that contains optional definition.
 
-   > [!NOTE]
-   >
-   > Only the above-mentioned three files will be added to CMake.
+> [!NOTE]
+>
+> Only the above-mentioned three files will be added to CMake.
 
 2. Make sure to document the code. Please use Doxygen to document this project.
 3. Add an entry to `CMakeLists.txt` at the root of the repository.
