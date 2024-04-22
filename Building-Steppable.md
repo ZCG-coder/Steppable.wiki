@@ -1,4 +1,4 @@
-# Building Steppable
+# Building Steppable (CMake)
 
 ## Introduction
 
@@ -17,15 +17,15 @@ To get started, you would need:
 | [Python](https://python.org)               | Building     | None                    | **YES**   |
 | [Git](https://git-scm.org)                 | Downloading  | Download as Zip         | NO        |
 
-First, **clone the repository**. Using the command:
+First, **clone the repository** using the command:
 
 ```console
-$ git clone https://github.com/ZCG-Coder/Steppable.git
+$ git clone https://github.com/ZCG-coder/Steppable.git
 Cloning into Steppable
 ...
 ```
 
-In order to clone the repository into a local folder.
+For more information on getting the source code, see [Getting the Source Code](Getting-the-Source.md).
 
 Then, in the local folder, make a new directory. You can call it whatever you like, but I would recommend calling it `build`.
 

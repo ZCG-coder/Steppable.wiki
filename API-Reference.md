@@ -33,36 +33,36 @@ To add a new feature, `a`:
 
 You may include the Steppable header files. They are:
 
-- `util.hpp` - Useful utilities for string manipulation, numbers, etc.
-- `colors.hpp` - Printing with colors, or with custom formats.
 - `argParse.hpp` - Argument parsing for executables.
+- `colors.hpp` - Printing with colors, or with custom formats.
 - `exceptions.hpp` - Exceptions to throw in case of error.
+- `fn/basicArithm.hpp` - Basic arithmetics.
 - `format.hpp` - String formatting.
 - `fraction.hpp` - Fractions in Steppable.
-- `number.hpp` - Numbers in Steppable.
 - `logging.hpp` - Log file creation and management.
+- `number.hpp` - Numbers in Steppable.
 - `output.hpp` - Console logging utilities.
 - `platform.hpp` - Platform-specific functions.
 - `rounding.hpp` - Round off numbers.
 - `symbols.hpp` - Mathematical symbols.
 - `testing.hpp` - Unit testing utilities.
-- `fn/basicArithm.hpp` - Basic arithmetics.
+- `util.hpp` - Useful utilities for string manipulation, numbers, etc.
 
 ### Using the Namespaces
 
 The symbols are sometimes inside namespaces. They are:
 
-- `steppable` - Root namespace. Public Methods are here.
-- `steppable::__internals::arithmetic` - Arithmetic functions.
-- `steppable::__internals::utils` - Utility functions.
-- `steppable::exceptions` - Exceptions.
-- `steppable::output` - Console logging utilities.
-- `steppable::__internals::format` - Text formatting.
-- `namespace steppable::__internals::numUtils` - Number manipulation utilities.
-- `steppable::__internals::stringUtils` - String manipulation utilities.
-- `steppable::__internals::symbols` - Mathematical symbols.
-- `steppable::testing` - Unit testing utilities.
+- `namespace steppable::__internals::arithmetic` - Arithmetic functions.
+- `namespace steppable::__internals::format` - Text formatting.
 - `namespace steppable::__internals::logging` - Log file creation and management.
+- `namespace steppable::__internals::numUtils` - Number manipulation utilities.
+- `namespace steppable::__internals::stringUtils` - String manipulation utilities.
+- `namespace steppable::__internals::symbols` - Mathematical symbols.
+- `namespace steppable::__internals::utils` - Utility functions.
+- `namespace steppable::exceptions` - Exceptions.
+- `namespace steppable::output` - Console logging utilities.
+- `namespace steppable::testing` - Unit testing utilities.
+- `namespace steppable` - Root namespace. Public Methods are here.
 
 ### Using the Library
 
