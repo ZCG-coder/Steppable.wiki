@@ -37,9 +37,9 @@ $ mkdir build
 
 Release builds are commonly used for production. Therefore, the executables and libraries are often optimized, in order to save some storage for end users.
 
-CMake defaults to release builds, which means that one needs not to specify any options to make a release build.
+CMake defaults to release builds, which means that one need not to specify any options to make a release build.
 
-To make a release build:
+To make a **release build**:
 
 1. Open up a new terminal window, or `CMD.EXE` for Windows at the build directory.
 
@@ -51,7 +51,9 @@ To make a release build:
    ...
    ```
 
-   If you have `ninja` installed and working, you might as well configure the project like this:
+   _For users with `ninja` installed and working, please use the build below:_
+
+
 
    ```console
    $ cmake .. -GNinja
@@ -64,7 +66,7 @@ To make a release build:
    $ make
    ```
 
-   CMake also supports invoking the build command itself. You can also call
+   CMake also supports invoking the build command itself. You can also call:
 
    ```console
    $ cmake ---build .
@@ -89,7 +91,7 @@ To make a release build:
    ...
    ```
 
-   If you have `ninja` installed and working, you might as well configure the project like this:
+   _For users with `ninja` installed and working, please use the build below:_
 
    ```console
    $ cmake .. -GNinja -DCMAKE_BUILD_TYPE=Debug
