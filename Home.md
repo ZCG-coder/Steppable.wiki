@@ -8,12 +8,10 @@ Welcome to the Steppable wiki!
 
 ### How does it work?
 
-We found that there is no simpler method of writing a step-by-step solver than imitating how a human solves it.
-So we wrote a parser that converts the input into a tree, and then we wrote a calculator that solves the tree step by
-step. Finally, the reporter shows the steps and results to the user in a human-readable format.
+We found that there is no better nor simpler method of writing a step-by-step solver than imitating how a human would solve it.
+So we wrote a parser that converts the input into a tree, and then we wrote a calculator that solves the tree step by step. Finally, the reporter shows the steps and results to the user in a human-readable format.
 
-Currently, only the calculator and the reporter are implemented, with very limited functionality. Here is a list of what
-we are planning to implement next (and in the near future):
+Currently, only the calculator and the reporter are implemented, with very limited functionality. Here is a list of what we are planning to implement next (and in the near future):
 
 - [ ] Parser
 - [ ] Calculator and reporter (all the major functions)
@@ -34,21 +32,16 @@ we are planning to implement next (and in the near future):
     - [ ] Expansion of polynomials
     - [ ] Factoring of polynomials
 
-The parser is the most difficult part of the project, so we will probably start with the calculator and reporter first.
-When implemented, it will probably call the calculator(s) (which is/are compiled into executable format together with
-the
-reporter) and then show the result to the user.
+The parser is the most difficult part of the project, so we will start with the calculator and reporter first.
+When implemented, it will probably call the calculator(s) (which is/are compiled into executable format together with the reporter) and then show the result to the user.
 
 ### What is this?
 
-This project attempts to make a CAS that solves problems like a human does. It even adds, subtracts, multiplies, and
-divides using the column method. This is because we believe that a CAS should be able to solve problems step by step, so
-that the user can understand how the problem is solved.
+This project attempts to make a CAS that solves problems like a human does. It even adds, subtracts, multiplies, and divides using the column method. This is because we believe that a CAS should be able to solve problems step by step, so that the user can understand how the problem is solved.
 
 ### What this is not?
 
-This is not a CAS intended for high-performance computing. This is because the basic arithmetic operations are much more
-time-consuming than the plain old `+`, `-`, `*`, and `/` (around 10 times slower).
+This is not a CAS intended for high-performance computing. This is because the basic arithmetic operations are much more time-consuming than the plain old `+`, `-`, `*`, and `/` (around 10 times slower). The amount of coding needed for high-performance computing would take a considerable amount of time to design, program and debug. We may try it after we this CAS is fully functional.
 
 ### Why another CAS?
 
@@ -69,3 +62,7 @@ possible.
 
 - [Build the Project](building.md)
 - [Use the API](api.md)
+
+## Project Release: 
+
+Please expect the project to be functional before 2028.
