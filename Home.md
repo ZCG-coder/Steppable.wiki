@@ -55,9 +55,7 @@ Out of [this list](https://en.wikipedia.org/wiki/List_of_computer_algebra_system
 ### How to contribute?
 
 Welcome to our project! We are glad that you are interested in contributing to our project. Please make a
-[pull request](https://github.com/ZCG-Coder/Steppable/pull) in order to contribute to the project, and we will review it as soon as
-possible.
-
+[pull request](https://github.com/ZCG-Coder/Steppable/pull) in order to contribute to the project, and we will review it as soon as possible. But most importantly above all, we hope you will enjoy using this project and have fun coding !
 ## Contents
 
 - [Build the Project](building.md)
