@@ -3,11 +3,6 @@
 On platforms where Python is available, you can use the `build.py` script to build Steppable. It is a simple script that
 can replace the need for CMake, Make, and other build tools.
 
-> [!WARNING]
->
-> - The `build.py` script is still in development. It may not work as expected.
-> - This feature is only available on the `develop` branch. For its status, see pull request [#12](https://github.com/ZCG-coder/Steppable/pull/12).
-
 ## Get Started
 
 To get started, you would need:
