@@ -45,6 +45,8 @@ This project attempts to make a CAS that solves problems like a human does. It e
 
 This is not a CAS intended for high-performance computing. This is because the basic arithmetic operations are much more time-consuming than the plain old `+`, `-`, `*`, and `/` (around 10 times slower). The amount of coding needed for high-performance computing would take a considerable amount of time to design, program and debug. We may try it after we this CAS is fully functional.
 
+See the [Performance Page](https://github.com/ZCG-coder/Steppable/wiki/Performance) for more information.
+
 ## Why another CAS?
 
 Out of [this list](https://en.wikipedia.org/wiki/List_of_computer_algebra_systems), we could not find a CAS that is:
