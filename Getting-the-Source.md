@@ -14,8 +14,7 @@ You may also work on the cloud using GitHub Codespaces.
 
 ## Branches
 
-The development work of Steppable is done on the `develop` branch. It is not recommended to use the develop branch for
-production, but nevertheless it is a good place to see the latest features and bug fixes.
+The development work of Steppable is done in the `develop` branch. It is not recommended to use the develop branch for production, but nevertheless it is a good place to see the latest features and bug fixes.
 
 The `main` branch is the stable branch. It is recommended to use this branch for production. Currently, except for
 merging from `develop` and some small changes, no new features are added to this branch.
