@@ -6,8 +6,11 @@ Welcome to the Steppable wiki!
 
 ## Contents
 
-- **[Frequently-asked Questions](FAQ.md)**
-- [Getting the Source](Getting-the-Source.md)
-- [Build the Project](Building-Steppable.md)
-- [Building the Project (*build.py*)](Building-Steppable-(build.py).md)
-- [Use the API](API-Reference.md)
+- **[[Frequently-asked Questions|FAQ]]**
+- **[[Downloads|Downloads]]**
+- [[Getting the Source|Getting-the-Source]]
+- [[Build the Project (CMake)|Building-Steppable]]
+- [[Build the Project (build.py)|Building-Steppable-(build.py)]]
+- [[Use the API|API-Reference]]
+- [[Performance]]
+- **[External Documentation](https://steppable.nwsoft.tech)**
