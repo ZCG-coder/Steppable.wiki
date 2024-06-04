@@ -21,7 +21,7 @@ Currently, only the calculator and the reporter are implemented, with very limit
     - [x] Addition of integers and decimals
     - [x] Subtraction of integers and decimals
     - [x] Multiplication of integers and decimals
-    - [x] Powers of integers
+    - [x] Powers of integers and decimals
     - [x] Division of integers and decimals
     - [x] Addition of fractions
     - [x] Subtraction of fractions
@@ -30,7 +30,10 @@ Currently, only the calculator and the reporter are implemented, with very limit
     - [x] Division of fractions
     - [X] API for numbers
     - [X] API for fractions
-    - [ ] Conversion between fractions and decimals
+    - [X] Factorials
+    - [X] Conversion between fractions and decimals
+    - [ ] Logarithms
+    - [ ] Trigonometric Functions ($sin$, $cos$, $tan$, $asin$, $acos$, $atan$...)
     - [ ] Expansion of polynomials
     - [ ] Factoring of polynomials
 
