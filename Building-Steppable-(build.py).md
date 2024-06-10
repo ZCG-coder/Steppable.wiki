@@ -1,5 +1,12 @@
 # Building Steppable (`build.py`)
 
+> [!IMPORTANT]
+> It is reported that CL.EXE cannot build Steppable, as nanobind, one of Steppable's dependencies **cannot be built under Visual Studio.**
+> There is nothing that we can do, except to wait for a new release of Visual Studio. In the meantime, check out [this Discussion post](
+> https://github.com/ZCG-coder/Steppable/discussions/31) for more information.
+>
+> Thank you.
+
 On platforms where Python is available, you can use the `build.py` script to build Steppable. It is a simple script that
 can replace the need for CMake, Make, and other build tools.
 
