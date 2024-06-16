@@ -74,6 +74,10 @@ void myFunction()
 - Braces should be on the next line of the statement, and should **NOT** be on the same line.
 - Braces should **NOT** be indented.
 
+> [!TIP]
+>
+> Single-line statements need not to have braces. Most formatters will get rid of them anyway.
+
 - **Good**:
 
 ```cpp
