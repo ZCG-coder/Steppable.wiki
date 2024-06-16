@@ -4,11 +4,17 @@
 - **[[Downloads|Downloads]]**
 - **[External Documentation](https://steppable.nwsoft.tech)**
 
-## Building
+## Contributing
+
+### Building
 
 - [[Getting the Source|Getting-the-Source]]
 - [[Build the Project (CMake)|Building-Steppable]]
 - [[Build the Project (build.py)|Building-Steppable-(build.py)]]
+
+### Development
+
+- [[Workflow|Workflow]]
 
 ## API Documentation
 - [[Use the API|API-Reference]]
