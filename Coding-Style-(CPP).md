@@ -76,7 +76,8 @@ void myFunction()
 
 > [!TIP]
 >
-> Single-line statements need not to have braces. Most formatters will get rid of them anyway.
+> - Single-line statements need not to have braces. Most formatters will get rid of them anyway.
+> - Indent single-line statements for differentiation.
 
 - **Good**:
 
@@ -87,6 +88,17 @@ void myFunction()
     {
         // Do something.
     }
+}
+```
+
+- **Good**:
+
+```cpp
+
+void myFunction()
+{
+    if (true)
+        doSomething();
 }
 ```
 
@@ -115,8 +127,8 @@ void myFunction()
 ## Comments
 
 - Both single-line (`//`) and multi-line (`/* */`) comments are allowed. There is not a strict rule for this.
-- Use **English** for comments. Be clear and concise.
-- Add one space before the comment delimiter (`//`), if it is a single-line comment, and after it.
+- Use **English** for comments. Be clear and concise with the wording.
+- Add **ONE** space before the comment delimiter (`//`), if it is a single-line comment, and after it.
 
 - **Good**:
 
@@ -129,7 +141,7 @@ void myFunction()
 
 int main()
 {
-    doSomething(); // This is a single-line comment.
+    doSomething(); // This is a in-line comment.
 }
 ```
 
@@ -150,7 +162,7 @@ int main()
 
 ## Header Guards
 
-- Use `#pragma once` for header guards.
+- Use `#pragma once` for header guards. Do not `#define` macros for this.
 
 - **Good**:
 
@@ -204,22 +216,45 @@ namespace steppable::__internals::arithmetic
 > 
 > For the time being, put everything into the `steppable::__internals::arithmetic` namespace.
 
-## Tools that can help
+## Using the STL
 
-- [ClangFormat](https://clang.llvm.org/docs/ClangFormat.html) can help you format your code according to the standards. There is a `.clang-format` file in the
-    project root directory, which you can use to format your code.
+You can use features from the C++ 23 standard. You are encouraged to use more modern features instead of the old, but compatible features.
 
-    To format your code, you can use the following command:
+`util.hpp` also provides a range of functions. See [[API Reference]] for more information.
 
-    ```bash
-    clang-format -i <file>
-    ```
+> [!CAUTION]
+>
+> Do **NOT** `using namespace std;`. Doing so makes it easy to override the standard functions.
+>
+> Some Steppable functions may have the same names as the STL functions, but they take in strings instead.
+> `using namespace std;` will cause confusion and errors while compiling.
 
-- `add_copyright_header.py` is a Python script that can add a header to your files. You can use this script to add
-    headers to your files instead of adding them manually.
+> [!NOTE]
+>
+> - It is fine to `using namespace` anything inside `std` or `steppable`, but not `std` or `steppable` itself.
+> - `namespace a = b;` is fine as well, as long as `a` is not `std` or anything starting with `steppable`.
 
-    To use the script, you can use the following command (you need to have Python 3 installed on your system):
+***
 
-    ```bash
-    python3 add_copyright_header.py <file>
-    ```
+> [!TIP]
+> ## Tools that can help
+>
+> If you are still confused by these rules, the following tools may help you make the code comply with them automatically.
+>
+> - [ClangFormat](https://clang.llvm.org/docs/ClangFormat.html) can help you format your code according to the standards. There is a `.clang-format` file in the
+>     project root directory, which you can use to format your code.
+>
+>     To format your code, you can use the following command:
+>
+>     ```bash
+>     clang-format -i <file>
+>     ```
+>
+> - `add_copyright_header.py` is a Python script that can add a header to your files. You can use this script to add
+>     headers to your files instead of adding them manually.
+>
+>     To use the script, you can use the following command (you need to have Python 3 installed on your system):
+>
+>     ```bash
+>     python3 add_copyright_header.py <file>
+>     ```
