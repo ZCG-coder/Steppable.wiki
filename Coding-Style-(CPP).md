@@ -234,6 +234,81 @@ You can use features from the C++ 23 standard. You are encouraged to use more mo
 > - It is fine to `using namespace` anything inside `std` or `steppable`, but not `std` or `steppable` itself.
 > - `namespace a = b;` is fine as well, as long as `a` is not `std` or anything starting with `steppable`.
 
+**Good**:
+
+```cpp
+#include <iostream>
+
+using std::cout;
+
+namespace a = b;
+
+int main()
+{
+    cout << a::myFunction();
+}
+```
+
+**Bad**:
+
+```cpp
+#include <iostream>
+
+using namespace std;
+
+namespace steppable
+{
+    int main()
+    {
+        cout << myFunction();
+    }
+}
+```
+
+## Spacing
+
+- **Always** put a space after a comma.
+- **Always** put a space before and after an operator.
+- **Always** put a space after a bracket if you are creating any sort of list (e.g., initializing an array or
+    initializer list).
+
+- **Good**:
+
+```cpp
+int myFunction(int myArgumentA, int myArgumentB)
+{
+    int myArray[] = { 1, 2, 3 };
+    int myVariable = myArgumentA + myArgumentB;
+}
+```
+
+- **Bad**:
+
+```cpp
+int myFunction(int myArgumentA,int myArgumentB)
+{
+    int myArray[] = {1,2,3};
+    int myVariable = myArgumentA+myArgumentB;
+}
+```
+
+## File Structure
+
+- Each file should be structured as follows:
+    1. License header.
+    2. Header guards. 
+    3. Include statements.
+    4. Using statements.
+    5. Namespace.
+        1. Variables / constants / pointers.
+        2. Class / struct / union definitions
+        3. Function definitions
+
+- The order of the elements in the file should be as follows:
+    1. Public members.
+    2. Protected members.
+    3. Private members.
+
 ***
 
 > [!TIP]
