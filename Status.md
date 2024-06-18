@@ -6,6 +6,7 @@ This document contains all the build badges of Steppable, at a glance.
 
 Except constant failures of workflows - not safe at all for production.
 
+- ![Tests](https://camo.githubusercontent.com/d3419e80b80e9b64612b8fa214e6700e56f718906699229d34a779cd05635209/68747470733a2f2f7376672e746573742d73756d6d6172792e636f6d2f64617368626f6172642e7376673f703d313626663d3026733d30)
 - [![Benchmark on multiple platforms](https://github.com/ZCG-coder/Steppable/actions/workflows/benchmark.yml/badge.svg)](https://github.com/ZCG-coder/Steppable/actions/workflows/benchmark.yml)
 - [![CMake on multiple platforms](https://github.com/ZCG-coder/Steppable/actions/workflows/cmake-multi-platform.yml/badge.svg?branch=develop)](https://github.com/ZCG-coder/Steppable/actions/workflows/cmake-multi-platform.yml)
 - [![CodeQL](https://github.com/ZCG-coder/Steppable/actions/workflows/codeql.yml/badge.svg?branch=develop)](https://github.com/ZCG-coder/Steppable/actions/workflows/codeql.yml)
