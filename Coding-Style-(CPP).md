@@ -76,7 +76,7 @@ void myFunction()
 
 > [!TIP]
 >
-> - Single-line statements need not to have braces. Most formatters will get rid of them anyway.
+> - Single-line statements need not have braces. Most formatters will get rid of them anyway.
 > - Indent single-line statements for differentiation.
 
 - **Good**:
@@ -193,7 +193,7 @@ class MyClass
 
 - Use namespaces to group related classes and functions.
 - Put everything, except the `main` function, in a namespace.
-- Add a comment to the end of the namespace to indicate the end of the namespace.
+- Add a comment to the end of the namespace.
 
 - Example:
 
@@ -218,21 +218,22 @@ namespace steppable::__internals::arithmetic
 
 ## Using the STL
 
-You can use features from the C++ 23 standard. You are encouraged to use more modern features instead of the old, but compatible features.
+You can use features from the C++ 23 standard. Although the old functions are more compatible, you are
+encouraged to use the more modern features.
 
 `util.hpp` also provides a range of functions. See [[API Reference]] for more information.
 
 > [!CAUTION]
 >
-> Do **NOT** `using namespace std;`. Doing so makes it easy to override the standard functions.
+> Do **NOT** write `using namespace std;` in the code. Doing so makes it easy to override the standard functions.
 >
 > Some Steppable functions may have the same names as the STL functions, but they take in strings instead.
 > `using namespace std;` will cause confusion and errors while compiling.
 
 > [!NOTE]
 >
-> - It is fine to `using namespace` anything inside `std` or `steppable`, but not `std` or `steppable` itself.
-> - `namespace a = b;` is fine as well, as long as `a` is not `std` or anything starting with `steppable`.
+> - It is fine to write `using namespace` with anything inside `std` or `steppable`, but not `std` or `steppable` itself.
+> - The statement `namespace a = b;` is fine as well, as long as `a` is not `std` or anything starting with `steppable`.
 
 **Good**:
 
