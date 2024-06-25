@@ -26,6 +26,7 @@ Welcome to the Steppable wiki!
 
 ## API Documentation
 - [[Use the API|API-Reference]]
+- [[Supported Platforms|Supported-Platforms]]
 
 ## Others
 

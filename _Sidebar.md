@@ -24,6 +24,7 @@
 
 ## API Documentation
 - [[Using the API|API-Reference]] - How to use the Steppable API
+- [[Supported Platforms|Supported-Platforms]]
 
 ## Others
 
