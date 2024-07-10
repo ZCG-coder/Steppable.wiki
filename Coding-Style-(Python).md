@@ -175,6 +175,40 @@ if __name__ == "__main__":
     my_function()
 ```
 
+## Typing
+
+- Use type hints wherever possible. This will help in understanding the code and also in debugging.
+- **Good**:
+    
+```python
+def my_function(a: int, b: str) -> float:
+    return float(a)
+```
+
+- **Bad**:
+
+```python
+def my_function(a, b):  # No type hints.
+    return float(a)
+```
+
+- Add type hints to function parameters and return types. If the function does not return anything, use `None`.
+- Add a documentation string to the function, and add type hints to the parameters and return types.
+
+```python
+def my_function(a: int, b: str) -> float:
+    """
+    This function takes two parameters, an integer and a string, and returns a float.
+    :param a: An integer.
+    :param b: A string.
+    :return: A float.
+    :raises ValueError: If a is zero.
+    """
+    if a == 0:
+        raise ValueError("a cannot be zero.")
+    return float(a)
+```
+
 ## Python Version
 
 - The code should be compatible with the last 3 subversions of Python. The code should be tested with the latest version
