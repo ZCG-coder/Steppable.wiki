@@ -8,6 +8,33 @@
 
 Please expect the project to be functional before 2028.
 
+## How can I help?
+
+Welcome to our project! We are glad that you are interested in contributing to our project.
+
+You can:
+
+1. Write / modify code
+    If you can code in C++ at an intermediate level, it should be easy to contribute to this project. You can also refer to the "Development" section under "Contributing" to learn more. We are currently looking for:
+    - More components
+    - Better accuracy
+    - An expression parser.
+
+    When you are done, please open a [pull request](https://github.com/ZCG-Coder/Steppable/pull) in order to contribute to the project, and we will review it as soon as possible.
+
+2. Propose
+    If you know any functions that are not yet implemented by this project, you can let us know by opening an [issue (feature request)](https://github.com/ZCG-coder/Steppable/issues/new?assignees=ZCG-coder&labels=T-Feature&projects=&template=feature_request.md&title=Feature+request).
+
+3. Translate
+    If you know a language that is not yet added to this project, you can translate our components! We are now looking for:
+    - French
+    - Spanish
+    - Simplified Chinese (Mainland China)
+    - Russian
+    See the [[Translations]] page for more information.
+
+Most importantly, we hope you will enjoy using this project and have fun coding!
+
 ## How does it work?
 
 We found that there is no better nor simpler method of writing a step-by-step solver than imitating how a human would solve it.
@@ -17,23 +44,29 @@ Currently, only the calculator and the reporter are implemented, with very limit
 
 - [ ] Parser
 - [ ] Calculator and reporter (all the major functions)
-    - [x] Comparison of integers and decimal
-    - [x] Addition of integers and decimals
-    - [x] Subtraction of integers and decimals
-    - [x] Multiplication of integers and decimals
-    - [x] Powers of integers and decimals
-    - [x] Division of integers and decimals
-    - [x] Addition of fractions
-    - [x] Subtraction of fractions
-    - [x] Multiplication of fractions
-    - [X] Simplification of fractions
-    - [x] Division of fractions
     - [X] API for numbers
+        - [x] Comparison of integers and decimal
+        - [x] Addition of integers and decimals
+        - [x] Subtraction of integers and decimals
+        - [x] Multiplication of integers and decimals
+        - [x] Powers of integers and decimals
+        - [x] Division of integers and decimals
     - [X] API for fractions
+        - [x] Addition of fractions
+        - [x] Subtraction of fractions
+        - [x] Multiplication of fractions
+        - [X] Simplification of fractions
+        - [x] Division of fractions
+        - [X] Conversion between fractions and decimals
+    - [X] Calculus
+        - [X] Numerical Integration
+        - [ ] Symbolic Integration
+        - [ ] Numerical Differentiation
+        - [ ] Symbolic Differentiation
     - [X] Factorials
-    - [X] Conversion between fractions and decimals
-    - [ ] Logarithms
-    - [ ] Trigonometric Functions ($sin$, $cos$, $tan$, $asin$, $acos$, $atan$...)
+    - [X] Logarithms
+    - [X] Trigonometric Functions ($\sin$, $\cos$, $\tan$, $\arcsin$, $\arccos$, $\arctan$...)
+    - [X] `atan2`
     - [ ] Expansion of polynomials
     - [ ] Factoring of polynomials
 
@@ -58,8 +91,3 @@ Out of [this list](https://en.wikipedia.org/wiki/List_of_computer_algebra_system
 - Solves step by step
 - Runs even without internet connection
 - Has no external dependencies (including BigNum libraries)
-
-## How to contribute?
-
-Welcome to our project! We are glad that you are interested in contributing to our project. Please make a
-[pull request](https://github.com/ZCG-Coder/Steppable/pull) in order to contribute to the project, and we will review it as soon as possible. But most importantly above all, we hope you will enjoy using this project and have fun coding !
