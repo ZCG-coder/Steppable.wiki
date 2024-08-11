@@ -6,10 +6,10 @@ This document describes the directory structure used by this project.
 
 - [`src` directory](#src-directory) - Source files of Steppable.
 - [`include` directory](#include-directory) - Header files of Steppable.
-- [`tests` directory](#tests-directory) - Header files of Steppable.
-- [`tools` directory](#tools-directory) - Header files of Steppable.
-- [`lib` directory](#lib-directory) - Header files of Steppable.
-- [`res` directory](#res-directory) - Header files of Steppable.
+- [`tests` directory](#tests-directory) - Test files of Steppable components.
+- [`tools` directory](#tools-directory) - Tool scripts for the development of Steppable.
+- [`lib` directory](#lib-directory) - Steppable Python bindings.
+- [`res` directory](#res-directory) - Resource files.
 
 ### `include` directory
 

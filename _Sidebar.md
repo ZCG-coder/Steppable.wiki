@@ -24,7 +24,7 @@
 
 ## API Documentation
 
-- [[Directory-Structure]] - The directory structure used by this project.
+- [[Directory Structure|Directory-Structure]] - The directory structure used by this project.
 - [[Using the API|API-Reference]] - How to use the Steppable API
 - [[Supported Platforms|Supported-Platforms]]
 
