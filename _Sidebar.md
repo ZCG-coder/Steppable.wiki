@@ -23,6 +23,8 @@
 - [[Coding Style (C++)|Coding-Style-(CPP)]] - Style guidelines for CPP code in this project
 
 ## API Documentation
+
+- [[Directory-Structure]] - The directory structure used by this project.
 - [[Using the API|API-Reference]] - How to use the Steppable API
 - [[Supported Platforms|Supported-Platforms]]
 

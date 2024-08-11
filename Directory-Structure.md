@@ -6,16 +6,20 @@ This document describes the directory structure used by this project.
 
 - [`src` directory](#src-directory) - Source files of Steppable.
 - [`include` directory](#include-directory) - Header files of Steppable.
+- [`tests` directory](#tests-directory) - Header files of Steppable.
+- [`tools` directory](#tools-directory) - Header files of Steppable.
+- [`lib` directory](#lib-directory) - Header files of Steppable.
+- [`res` directory](#res-directory) - Header files of Steppable.
 
 ### `include` directory
 
-See [[API-Reference#using-the-header-files]] for more information on Steppable header files.
+See [[the API Reference|API-Reference#using-the-header-files]] for more information on Steppable header files.
 
 The `CMakeLists.txt` in this directory is responsible for adding the correct include directory to all components.
 
 ### `src` directory
 
-This directory contains source files of Steppable components and Steppable itself. The files for Steppable itself implements the functions declared in the include files. The source files of components are organized into classes. See [[API-Reference#c-api]] for more information on these classes.
+This directory contains source files of Steppable components and Steppable itself. The files for Steppable itself implements the functions declared in the include files. The source files of components are organized into classes. See [[the API Reference|API-Reference#c-api]] for more information on these classes.
 
 Only C++ files are present in this directory, the Python source files are either in [`tools`](#tools-directory) or [`lib`](#lib-directory).
 
@@ -49,4 +53,4 @@ This directory contains the localized string lists for Steppable. The `.stp_stri
 
 ### `tools` directory
 
-Contains useful scripts / tools to assist the development of Steppable.
+Contains useful scripts / tools to assist the development of Steppable. Most of them are written in Python.
