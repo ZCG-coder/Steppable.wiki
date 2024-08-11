@@ -21,7 +21,7 @@ To get started, you would need:
 | [LLVM Clang](https://clang.llvm.org)       | C++ Compiler | GCC, MSVC...            | **YES**   |
 | [CMake](https://cmake.org)                 | Configure    | None                    | **YES**   |
 | [Make](https://www.gnu.org/software/make/) | Building     | Ninja, Visual Studio... | **YES**   |
-| [Python](https://python.org)               | Building     | None                    | **YES**   |
+| [Python](https://python.org)               | Building     | None                    | NO        |
 | [Git](https://git-scm.org)                 | Downloading  | Download as Zip         | NO        |
 
 First, **clone the repository** using the command:
@@ -58,9 +58,7 @@ To make a **release build**:
    ...
    ```
 
-   _For users with `ninja` installed and working, please use the build below:_
-
-
+   _For users with `ninja` installed and working, please use the command below:_
 
    ```console
    $ cmake .. -GNinja
@@ -76,7 +74,7 @@ To make a **release build**:
    CMake also supports invoking the build command itself. You can also call:
 
    ```console
-   $ cmake ---build .
+   $ cmake --build .
    [1/70] Build CXX object...
    ```
 
@@ -114,15 +112,22 @@ To make a release build:
    CMake also supports invoking the build command itself. You can also call
 
    ```console
-   $ cmake ---build . ---config Debug
+   $ cmake ---build . --config Debug
    [1/70] Build CXX object...
    ```
 
 4. The binaries are in the `bin/` directory in the build directory, and the libraries are in the `lib/` directory. You can run the binaries with a debugger to inspect them for bugs.
 
+## Extra options
+
+Steppable has some features that are only available when a certain option is turned on.
+
+- `STP_BUILD_COMPONENT_EXECUTABLE` - Enables individual component executable files to be built, for debugging and testing purposes.
+- `STP_NO_BINDINGS` - Disables the building of Steppable Python bindings. Useful if you do not have Python.
+
 ## Using the built libraries
 
-In the `lib` directory, there should be a file starting `steppyble`. It is a compiled Python shared object, which can be imported from Python.
+In the `lib` directory, there should be a file starting with `steppyble`. It is a compiled Python shared object, which can be imported from Python.
 
 ```pycon
 >>> import steppyble

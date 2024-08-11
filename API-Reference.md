@@ -1,6 +1,6 @@
 # API Reference
 
-Steppable has an API in C++ and Python.
+Steppable has an API in C++ and Python. This document briefly describes how to use the API.
 
 ## C++ API
 
@@ -8,24 +8,32 @@ You may use the API by adding a new component.
 
 To add a new feature, `a`:
 
-1. Add a directory called `src/a` in the Steppable directory, with at least three files:
+1. Add a directory called `src/origin/a` in the Steppable directory, with at least three files:
 
    - `a.cpp` - The main file. The `main` function should be present, as it is the entry point of the executable.
    - `aReport.cpp` - The report file to show the results.
    - `aReport.hpp` - A header that contains optional definition.
 
 > [!NOTE]
+> The `origin` is the class where the component should belong to. Currently, there are three classes:
+> - `base` - Base conversion tools.
+> - `calc` - Including arithmetic, trigonometry and more. Excluding calculus and symbolic math.
+> - `calculus` - Calculus functions, including integrals and derivatives.
+> Decide carefully the origin of your component.
+
+> [!IMPORTANT]
 >
-> Only the above-mentioned three files will be added to CMake.
+> - Only the above-mentioned three files will be added to CMake.
+> - Do not omit the report files, even if the program does not produce step-by-step output. You should either leave it blank, or add a comment saying that the file is not used.
 
 2. Make sure to document the code. Please use Doxygen to document this project.
 3. Add an entry to `CMakeLists.txt` at the root of the repository.
 
    ```cmake
    set(COMPONENTS
-       add
+       calc::add
        ...
-       a # Replace with yours
+       origin::a # Replace with yours
    )
    ```
 
@@ -33,10 +41,14 @@ To add a new feature, `a`:
 
 You may include the Steppable header files. They are:
 
-- `argParse.hpp` - Argument parsing for executables.
+- `argParse.hpp` - Argument parsing for executable files.
 - `colors.hpp` - Printing with colors, or with custom formats.
+- `constants.hpp` - Constants, e.g., $\pi$, $\displaystyle\frac{\pi}2$.
 - `exceptions.hpp` - Exceptions to throw in case of error.
-- `fn/basicArithm.hpp` - Basic arithmetics.
+- `fn/basicArithm.hpp` - Basic arithmetic.
+- `fn/calculus.hpp` - Calculus functions.
+- `fn/root.hpp` - types used by `root`.
+- `types/result.hpp` - Types representing a result.
 - `format.hpp` - String formatting.
 - `fraction.hpp` - Fractions in Steppable.
 - `logging.hpp` - Log file creation and management.
@@ -53,6 +65,7 @@ You may include the Steppable header files. They are:
 The symbols are sometimes inside namespaces. They are:
 
 - `namespace steppable::__internals::arithmetic` - Arithmetic functions.
+- `namespace steppable::__internals::calculus` - Calculus functions.
 - `namespace steppable::__internals::format` - Text formatting.
 - `namespace steppable::__internals::logging` - Log file creation and management.
 - `namespace steppable::__internals::numUtils` - Number manipulation utilities.
@@ -63,6 +76,12 @@ The symbols are sometimes inside namespaces. They are:
 - `namespace steppable::output` - Console logging utilities.
 - `namespace steppable::testing` - Unit testing utilities.
 - `namespace steppable` - Root namespace. Public Methods are here.
+
+> [!TIP]
+> The `__internals` part of the namespace does not indicate that you cannot use it in public code. Instead, it means
+> that the functions in the namespace should not be called directly from any user interface, in production code.
+> For example, `steppable::__internals::add` should only be called by other components, but the user cannot directly
+> interact with it (if `STP_BUILD_COMPONENT_EXECUTABLE` is turned off).
 
 ### Using the Library
 
