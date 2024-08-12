@@ -45,7 +45,7 @@ You may include the Steppable header files. They are:
 - `colors.hpp` - Printing with colors, or with custom formats.
 - `constants.hpp` - Constants, e.g., $\pi$, $\displaystyle\frac{\pi}2$.
 - `exceptions.hpp` - Exceptions to throw in case of error.
-- `fn/basicArithm.hpp` - Basic arithmetic.
+- `fn/calc.hpp` - Basic arithmetic.
 - `fn/calculus.hpp` - Calculus functions.
 - `fn/root.hpp` - types used by `root`.
 - `types/result.hpp` - Types representing a result.
