@@ -7,11 +7,11 @@ can replace the need for CMake, Make, and other build tools.
 
 To get started, you would need:
 
-| Software                                   | Purpose      | Alternatives            | Required? |
-| ------------------------------------------ | ------------ | ----------------------- | --------- |
-| [LLVM Clang](https://clang.llvm.org)       | C++ Compiler | GCC, MSVC...            | **YES**   |
-| [Python](https://python.org)               | Building     | None                    | **YES**   |
-| [Git](https://git-scm.org)                 | Downloading  | Download as Zip         | NO        |
+| Software                             | Purpose      | Alternatives    | Required? |
+|--------------------------------------|--------------|-----------------|-----------|
+| [LLVM Clang](https://clang.llvm.org) | C++ Compiler | GCC, MSVC...    | **YES**   |
+| [Python](https://python.org)         | Building     | None            | **YES**   |
+| [Git](https://git-scm.org)           | Downloading  | Download as Zip | NO        |
 
 First, **clone the repository** using the command:
 

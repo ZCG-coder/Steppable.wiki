@@ -6,34 +6,34 @@ The Python code in this project follows the following standard.
 
 - All variables (arguments), functions (methods) and files should be in `snake_case`. Classes should be in `PascalCase`.
 - Names may contain **ONE** underscore (`_`) at the beginning or the end of the name, in order to differentiate from the
-    keywords or other variables in the parent scope.
+  keywords or other variables in the parent scope.
 - **Good**:
 
-```python
-class MyClass:
-    my_variable = 0
-
-    def my_function(
-        my_argument_a,
-        my_argument_b_,
-        _my_argument_c
-    ):
-        pass
-```
+  ```python
+  class MyClass:
+      my_variable = 0
+  
+      def my_function(
+              my_argument_a,
+              my_argument_b_,
+              _my_argument_c
+      ):
+          pass
+  ```
 
 - **Bad**:
 
-```python
-class myClass:  # Not PascalCase.
-    myVariable = 0  # Not snake_case.
-
-    def myFunction(
-        myArgumentA,  # Not snake_case.
-        myArgumentB,  # Not snake_case.
-        __myArgumentC  # Not snake_case, and two underscores.
-    ):
-        pass
-```
+  ```python
+  class myClass:  # Not PascalCase.
+      myVariable = 0  # Not snake_case.
+  
+      def myFunction(
+              myArgumentA,  # Not snake_case.
+              myArgumentB,  # Not snake_case.
+              __myArgumentC  # Not snake_case, and two underscores.
+      ):
+          pass
+  ```
 
 ## Indentation
 
@@ -44,6 +44,7 @@ class myClass:  # Not PascalCase.
 def my_function():
     if True:
         # Do something.
+        pass
 ```
 
 - **Bad**:
@@ -52,6 +53,7 @@ def my_function():
 def my_function():
     if True:
     # Do something.
+        pass
 ```
 
 ## Line Length
@@ -65,6 +67,7 @@ my_variable = (
     "that needs to be broken into multiple lines."
 )
 ```
+
 - **Bad**:
 
 ```python
@@ -162,13 +165,16 @@ from my_module import my_function
 # Constants
 MY_CONSTANT = 0
 
+
 # Classes
 class MyClass:
     pass
 
+
 # Functions
 def my_function():
     pass
+
 
 # Main code (driver code) if necessary / for testing
 if __name__ == "__main__":
@@ -179,7 +185,7 @@ if __name__ == "__main__":
 
 - Use type hints wherever possible. This will help in understanding the code and also in debugging.
 - **Good**:
-    
+
 ```python
 def my_function(a: int, b: str) -> float:
     return float(a)
@@ -212,54 +218,55 @@ def my_function(a: int, b: str) -> float:
 ## Python Version
 
 - The code should be compatible with the last 3 subversions of Python. The code should be tested with the latest version
-    of Python.
+  of Python.
 
 > [!NOTE]
 > As of now, the latest version is Python 3.12. Therefore, the last 3 subversions are 3.10, 3.11, and 3.12.
 
 - Be very careful with version-specific features. If you use a feature that is not available in the last 3 subversions,
-    just do not use it.
+  just do not use it.
 
 ***
 
 > [!TIP]
-> 
+>
 > ## Tools
-> 
-> The Python code in this project follows the [Black](https://black.readthedocs.io/en/stable/) code style. The code should be formatted using Black before
+>
+> The Python code in this project follows the [Black](https://black.readthedocs.io/en/stable/) code style. The code
+> should be formatted using Black before
 > pushing to the repository.
-> 
+>
 > ### Formatting
-> 
+>
 > The code should be formatted using Black. You can install Black using pip:
-> 
+>
 > ```bash
 > pip install black
 > ```
-> 
+>
 > *OR* install everything in the `pyproject.toml` file:
-> 
+>
 > ```bash
 > pip install .
 > ```
-> 
+>
 > To format the code, use the following command:
-> 
+>
 > ```bash
 > black .
 > ```
 > and it will format the code according to the Black code style.
-> 
+>
 > ### Sorting Imports
-> 
+>
 > The imports should be sorted using `isort`. You can install `isort` using pip:
-> 
+>
 > ```bash
 > pip install isort
 > ```
-> 
+>
 > To sort the imports, use the following command:
-> 
+>
 > ```bash
 > isort .
 > ```

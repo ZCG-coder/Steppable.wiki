@@ -10,7 +10,7 @@ result, one needs an external build system, e.g., [Make](https://www.gnu.org/sof
 To get started, you would need:
 
 | Software                                   | Purpose      | Alternatives            | Required? |
-| ------------------------------------------ | ------------ | ----------------------- | --------- |
+|--------------------------------------------|--------------|-------------------------|-----------|
 | [LLVM Clang](https://clang.llvm.org)       | C++ Compiler | GCC, MSVC...            | **YES**   |
 | [CMake](https://cmake.org)                 | Configure    | None                    | **YES**   |
 | [Make](https://www.gnu.org/software/make/) | Building     | Ninja, Visual Studio... | **YES**   |
@@ -27,7 +27,8 @@ Cloning into Steppable
 
 For more information on getting the source code, see [Getting the Source Code](Getting-the-Source.md).
 
-Then, in the local folder, make a new directory. You can call it whatever you like, but I would recommend calling it `build`.
+Then, in the local folder, make a new directory. You can call it whatever you like, but I would recommend calling it
+`build`.
 
 ```console
 $ mkdir build
@@ -35,7 +36,8 @@ $ mkdir build
 
 ### Release Build
 
-Release builds are commonly used for production. Therefore, the executables and libraries are often optimized, in order to save some storage for end users.
+Release builds are commonly used for production. Therefore, the executables and libraries are often optimized, in order
+to save some storage for end users.
 
 CMake defaults to release builds, which means that one need not to specify any options to make a release build.
 
@@ -75,7 +77,8 @@ To make a **release build**:
 
 ### Debug build
 
-Debug builds are commonly used for development. The build also includes debug symbols, linking binary code to a human-readable format.
+Debug builds are commonly used for development. The build also includes debug symbols, linking binary code to a
+human-readable format.
 
 To make a release build:
 
@@ -109,18 +112,21 @@ To make a release build:
    [1/70] Build CXX object...
    ```
 
-4. The binaries are in the `bin/` directory in the build directory, and the libraries are in the `lib/` directory. You can run the binaries with a debugger to inspect them for bugs.
+4. The binaries are in the `bin/` directory in the build directory, and the libraries are in the `lib/` directory. You
+   can run the binaries with a debugger to inspect them for bugs.
 
 ## Extra options
 
 Steppable has some features that are only available when a certain option is turned on.
 
-- `STP_BUILD_COMPONENT_EXECUTABLE` - Enables individual component executable files to be built, for debugging and testing purposes.
+- `STP_BUILD_COMPONENT_EXECUTABLE` - Enables individual component executable files to be built, for debugging and
+  testing purposes.
 - `STP_NO_BINDINGS` - Disables the building of Steppable Python bindings. Useful if you do not have Python.
 
 ## Using the built libraries
 
-In the `lib` directory, there should be a file starting with `steppyble`. It is a compiled Python shared object, which can be imported from Python.
+In the `lib` directory, there should be a file starting with `steppyble`. It is a compiled Python shared object, which
+can be imported from Python.
 
 ```pycon
 >>> import steppyble

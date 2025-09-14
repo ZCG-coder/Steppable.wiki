@@ -10,21 +10,22 @@ To add a new feature, `a`:
 
 1. Add a directory called `src/origin/a` in the Steppable directory, with at least three files:
 
-   - `a.cpp` - The main file. The `main` function should be present, as it is the entry point of the executable.
-   - `aReport.cpp` - The report file to show the results.
-   - `aReport.hpp` - A header that contains optional definition.
+    - `a.cpp` - The main file. The `main` function should be present, as it is the entry point of the executable.
+    - `aReport.cpp` - The report file to show the results.
+    - `aReport.hpp` - A header that contains optional definition.
 
 > [!NOTE]
 > The `origin` is the class where the component should belong to. Currently, there are three classes:
 > - `base` - Base conversion tools.
 > - `calc` - Including arithmetic, trigonometry and more. Excluding calculus and symbolic math.
 > - `calculus` - Calculus functions, including integrals and derivatives.
-> Decide carefully the origin of your component.
+    > Decide carefully the origin of your component.
 
 > [!IMPORTANT]
 >
 > - Only the above-mentioned three files will be added to CMake.
-> - Do not omit the report files, even if the program does not produce step-by-step output. You should either leave it blank, or add a comment saying that the file is not used.
+> - Do not omit the report files, even if the program does not produce step-by-step output. You should either leave it
+    blank, or add a comment saying that the file is not used.
 
 2. Make sure to document the code. Please use Doxygen to document this project.
 3. Add an entry to `CMakeLists.txt` at the root of the repository.
@@ -87,18 +88,23 @@ The symbols are sometimes inside namespaces. They are:
 
 In namespace `steppable`, there are two classes, and one `enum`.
 
-- `class Number` - Steppable number. It can be added, subtracted, multiplied, divided, etc. For more information, see the [documentation for this](https://steppable.nwsoft.tech/classsteppable_1_1Number.html).
-- `class Fraction` - Steppable fraction. It also supports multiply arithmetic operators. For more information, see the [documentation for this](https://steppable.nwsoft.tech/classsteppable_1_1Fraction.html).
+- `class Number` - Steppable number. It can be added, subtracted, multiplied, divided, etc. For more information, see
+  the [documentation for this](https://steppable.nwsoft.tech/classsteppable_1_1Number.html).
+- `class Fraction` - Steppable fraction. It also supports multiply arithmetic operators. For more information, see
+  the [documentation for this](https://steppable.nwsoft.tech/classsteppable_1_1Fraction.html).
 - `enum RoundingMode` - Specifies how the result should be rounded.
 
 In namespace `steppable::__internals::arithmetic`, there is one class and several methods.
 
-- `struct QuotientRemainder` - A `struct` representing the result and remainder from a division operation. For more information, see the [documentation for this](https://steppable.nwsoft.tech/structsteppable_1_1____internals_1_1arithmetic_1_1QuotientRemainder.html).
+- `struct QuotientRemainder` - A `struct` representing the result and remainder from a division operation. For more
+  information, see
+  the [documentation for this](https://steppable.nwsoft.tech/structsteppable_1_1____internals_1_1arithmetic_1_1QuotientRemainder.html).
 - For the other methods, refer to [the documentation](https://steppable.nwsoft.tech/basicArithm_8hpp.html).
 
 ## Python API
 
-The Python library is created using [nanobind](https://nanobind.readthedocs.io/en/latest/). You need to create the library on the same platform and using the same version of Python.
+The Python library is created using [nanobind](https://nanobind.readthedocs.io/en/latest/). You need to create the
+library on the same platform and using the same version of Python.
 
 You may import the library as follows:
 
@@ -110,6 +116,8 @@ You may import the library as follows:
 
 There are three available classes.
 
-- `class Number` - Steppable number. It can be added, subtracted, multiplied, divided, etc. Operators are overloaded, same as in C++.
-- `class Fraction` - Steppable fraction. It also supports multiply arithmetic operators. Operators are overloaded, same as in C++.
+- `class Number` - Steppable number. It can be added, subtracted, multiplied, divided, etc. Operators are overloaded,
+  same as in C++.
+- `class Fraction` - Steppable fraction. It also supports multiply arithmetic operators. Operators are overloaded, same
+  as in C++.
 - `enum RoundingMode` - Specifies how the result should be rounded.

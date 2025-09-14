@@ -22,6 +22,7 @@ Except constant failures of workflows - not safe at all for production.
 - [![Lint](https://github.com/ZCG-coder/Steppable/actions/workflows/lint.yml/badge.svg?branch=main)](https://github.com/ZCG-coder/Steppable/actions/workflows/lint.yml)
 
 ## Miscellaneous
+
 - [![Greetings](https://github.com/ZCG-coder/Steppable/actions/workflows/greetings.yml/badge.svg)](https://github.com/ZCG-coder/Steppable/actions/workflows/greetings.yml)
 - [![Dependabot Updates](https://github.com/ZCG-coder/Steppable/actions/workflows/dependabot/dependabot-updates/badge.svg)](https://github.com/ZCG-coder/Steppable/actions/workflows/dependabot/dependabot-updates)
 - [![Mark stale issues and pull requests](https://github.com/ZCG-coder/Steppable/actions/workflows/stale.yml/badge.svg)](https://github.com/ZCG-coder/Steppable/actions/workflows/stale.yml)

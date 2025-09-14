@@ -7,17 +7,17 @@ The project has three branches: `main`, `develop` and `fix/...`. The `main` bran
 This branch is the main branch of the project. It is the most stable branch. All the code in this branch is tested on
 CI/CD pipelines. Before any releases, this is the most stable branch.
 
->[!IMPORTANT]
+> [!IMPORTANT]
 >
 >- **Do *NOT* push code directly to this branch.** This branch is protected and you cannot push code directly. Instead,
->create a pull request on a different branch and request a review.
+   > create a pull request on a different branch and request a review.
 
 ## `develop` branch
 
 This branch is the development branch of the project. All the new features are developed in this branch. This branch is
 **VERY** unstable and is subject to change at any time.
 
-As we develop new features one-by-one to avoid conflicts, we do not create feature branches from this branch, or from 
+As we develop new features one-by-one to avoid conflicts, we do not create feature branches from this branch, or from
 the main branch. When there is an ongoing pull request, you should work on the same feature that is planned to be added.
 When the feature is merged into the main branch, you can start working on the next feature.
 
@@ -34,12 +34,13 @@ should be reviewed and merged into the branch.
 
 The workflow of this project is as follows:
 
-1. **Create a new branch** from the `develop` branch when there is a feature that is being worked on, *OR* start directly
-    working on the feature that is being worked on in the `develop` branch.
+1. **Create a new branch** from the `develop` branch when there is a feature that is being worked on, *OR* start
+   directly
+   working on the feature that is being worked on in the `develop` branch.
 
 2. **Develop** the feature in the branch. Make sure to write tests for the feature. It is okay if the tests are not
-    passing, but make sure to ensure them working before merging the branch. If the tests fail, the pull request will
-    ***NOT*** be merged.
+   passing, but make sure to ensure them working before merging the branch. If the tests fail, the pull request will
+   ***NOT*** be merged.
 
 3. **Create a pull request** to the `develop` branch. Make sure to request a review from a team member.
 4. **Review** *(if you are a maintainer)* the pull request. Make sure the code is clean and the tests are passing.
@@ -49,9 +50,9 @@ The workflow of this project is as follows:
 When the `develop` branch is stable enough, i.e., the feature is ready to be released, we create a pull request to the
 `main` branch. The process is the same as the `develop` branch.
 
->[!NOTE]
+> [!NOTE]
 >
 >- We require at least one review for every pull request.
 >- If you are a maintainer, you should review the pull request only if it looks good. If there are any issues, request
->  changes and wait for the changes to be made.
+   > changes and wait for the changes to be made.
 >- We require **signed commits**. Make sure to sign your commits before pushing them.
