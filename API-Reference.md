@@ -65,14 +65,14 @@ You may include the Steppable header files. They are:
 
 The symbols are sometimes inside namespaces. They are:
 
-- `namespace steppable::__internals::arithmetic` - Arithmetic functions.
-- `namespace steppable::__internals::calculus` - Calculus functions.
-- `namespace steppable::__internals::format` - Text formatting.
-- `namespace steppable::__internals::logging` - Log file creation and management.
-- `namespace steppable::__internals::numUtils` - Number manipulation utilities.
-- `namespace steppable::__internals::stringUtils` - String manipulation utilities.
-- `namespace steppable::__internals::symbols` - Mathematical symbols.
-- `namespace steppable::__internals::utils` - Utility functions.
+- `namespace steppable::arithmetic` - Arithmetic functions.
+- `namespace steppable::calculus` - Calculus functions.
+- `namespace steppable::format` - Text formatting.
+- `namespace steppable::logging` - Log file creation and management.
+- `namespace steppable::numUtils` - Number manipulation utilities.
+- `namespace steppable::stringUtils` - String manipulation utilities.
+- `namespace steppable::symbols` - Mathematical symbols.
+- `namespace steppable::utils` - Utility functions.
 - `namespace steppable::exceptions` - Exceptions.
 - `namespace steppable::output` - Console logging utilities.
 - `namespace steppable::testing` - Unit testing utilities.
@@ -81,7 +81,7 @@ The symbols are sometimes inside namespaces. They are:
 > [!TIP]
 > The `__internals` part of the namespace does not indicate that you cannot use it in public code. Instead, it means
 > that the functions in the namespace should not be called directly from any user interface, in production code.
-> For example, `steppable::__internals::add` should only be called by other components, but the user cannot directly
+> For example, `steppable::add` should only be called by other components, but the user cannot directly
 > interact with it (if `STP_BUILD_COMPONENT_EXECUTABLE` is turned off).
 
 ### Using the Library
@@ -94,7 +94,7 @@ In namespace `steppable`, there are two classes, and one `enum`.
   the [documentation for this](https://steppable.nwsoft.tech/classsteppable_1_1Fraction.html).
 - `enum RoundingMode` - Specifies how the result should be rounded.
 
-In namespace `steppable::__internals::arithmetic`, there is one class and several methods.
+In namespace `steppable::arithmetic`, there is one class and several methods.
 
 - `struct QuotientRemainder` - A `struct` representing the result and remainder from a division operation. For more
   information, see

@@ -198,7 +198,7 @@ The C++ code in this project follows the following standard.
 - Example:
 
     ```cpp
-    namespace steppable::__internals::arithmetic
+    namespace steppable::arithmetic
     {
         class MyClass
         {
@@ -209,12 +209,12 @@ The C++ code in this project follows the following standard.
         {
             // Function definition.
         }
-    } // namespace steppable::__internals::arithmetic
+    } // namespace steppable::arithmetic
     ```
 
 > [!IMPORTANT]
 >
-> For the time being, put everything into the `steppable::__internals::arithmetic` namespace.
+> For the time being, put everything into the `steppable::arithmetic` namespace.
 
 ## Using the STL
 
